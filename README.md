@@ -308,6 +308,7 @@ Example data is provided in `example-test/`:
 cd example-test/Single-species_comparison
 bash run_example.sh
 ```
+![Uploading example_output_linkview_ORIG.png…]()
 - **Cross-species**: `example-test/Cross-species_comparison/`
 ```bash
 cd example-test/Cross-species_comparison
