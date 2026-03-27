@@ -308,13 +308,14 @@ Example data is provided in `example-test/`:
 cd example-test/Single-species_comparison
 bash run_example.sh
 ```
-![Uploading example_output_linkview_ORIG.png…]()
+![example_output_linkview_ORIG](https://github.com/user-attachments/assets/1ba6f204-7a03-469e-82cc-9c40e2a7db35)
+
 - **Cross-species**: `example-test/Cross-species_comparison/`
 ```bash
 cd example-test/Cross-species_comparison
 bash run_example.sh
 ```
-
+![cross_region_output_linkview](https://github.com/user-attachments/assets/b63039b5-ce1a-491a-9937-48c7ade9edaa)
 ---
 
 ## License
